@@ -15,5 +15,36 @@ body {
 }
 
 #content{
+    display: grid;
+    grid-template-columns: 3.5fr 1.5fr;
     background-color: rgb(231, 231, 231);
+}
+
+#projects {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+    padding-top:40px;
+}
+
+.pro {
+    border : 2px solid black;
+}
+
+#sidebar {
+    display: grid;
+    grid-template-rows: 2.75fr 2.75fr;
+    gap: 40px;
+    padding : 20px;
+    padding-top : 40px;
+}
+
+#anoun {
+    border : 2px solid black;
+}
+
+#trending {
+    border : 2px solid black;
 }
