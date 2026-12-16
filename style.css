@@ -1,0 +1,19 @@
+body {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1.25fr 5fr;
+    margin: 0;
+}
+
+#dash {
+    background-color: rgb(14, 158, 236);
+}
+
+#main {
+    display: grid;
+    grid-template-rows: 1.25fr 5fr;
+}
+
+#content{
+    background-color: rgb(231, 231, 231);
+}
